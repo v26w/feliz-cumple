@@ -1635,5 +1635,131 @@ button, input {
     .form-question {
         padding: 15px;
     }
+}/* ENCUESTA DE CUMPLEAÑOS */
+
+.birthday-form {
+    width: min(700px, 90%);
+    margin: 80px auto;
+    padding: 45px;
+    background: #fffaf3;
+    border: 3px solid var(--green);
+    border-radius: 20px;
+    box-shadow: 10px 10px 0 var(--pink);
+    color: var(--ink);
+}
+
+.form-eyebrow {
+    color: var(--orange);
+    font-size: .7rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.birthday-form h2 {
+    font-size: clamp(1.8rem, 4vw, 2.7rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.form-description {
+    text-align: center;
+    font-size: .85rem;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.birthday-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.form-question {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 22px;
+    background: white;
+    border: 2px solid #eadfce;
+    border-radius: 12px;
+}
+
+.form-question > label:first-child {
+    font-weight: 800;
+    font-size: .9rem;
+    line-height: 1.5;
+    margin-bottom: 5px;
+}
+
+.form-question .option {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    font-size: .82rem;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+.form-question input[type="radio"] {
+    accent-color: var(--green);
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+}
+
+.form-question textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 14px;
+    border: 2px solid #eadfce;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: .85rem;
+    resize: vertical;
+    outline: none;
+}
+
+.form-question textarea:focus {
+    border-color: var(--green);
+}
+
+.form-submit {
+    align-self: center;
+    padding: 15px 28px;
+    background: var(--green);
+    color: white;
+    border: 2px solid var(--ink);
+    box-shadow: 5px 5px 0 var(--ink);
+    font-family: inherit;
+    font-size: .75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.form-submit:hover {
+    transform: translate(3px, 3px);
+    box-shadow: 2px 2px 0 var(--ink);
+}
+
+/* ENCUESTA EN CELULARES */
+
+@media (max-width: 600px) {
+    .birthday-form {
+        width: 92%;
+        padding: 25px 18px;
+        margin: 50px auto;
+    }
+
+    .form-question {
+        padding: 17px;
+    }
 }
 
