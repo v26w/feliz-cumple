@@ -1762,4 +1762,133 @@ button, input {
         padding: 17px;
     }
 }
+/* ENCUESTA DE CUMPLEAÑOS */
+
+.birthday-form {
+    width: min(700px, 90%);
+    margin: 80px auto;
+    padding: 45px;
+    background: var(--cream);
+    border: 3px solid var(--green);
+    border-radius: 20px;
+    box-shadow: 10px 10px 0 var(--pink);
+    color: var(--ink);
+}
+
+.form-eyebrow {
+    text-align: center;
+    color: var(--orange);
+    font-size: .7rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.birthday-form h2 {
+    text-align: center;
+    font-size: clamp(1.8rem, 4vw, 2.7rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.form-description {
+    text-align: center;
+    font-size: .85rem;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.birthday-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.form-question {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 22px;
+    background: white;
+    border: 2px solid #eadfce;
+    border-radius: 12px;
+}
+
+.form-question > label:first-child {
+    font-weight: 800;
+    font-size: .9rem;
+    line-height: 1.5;
+}
+
+.form-question label.option {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    font-size: .82rem;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+.form-question input[type="radio"] {
+    accent-color: var(--green);
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+}
+
+.form-question textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 14px;
+    border: 2px solid #eadfce;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: .85rem;
+    resize: vertical;
+    outline: none;
+}
+
+.form-question textarea:focus {
+    border-color: var(--green);
+}
+
+.form-submit {
+    align-self: center;
+    padding: 15px 30px;
+    background: #8B6F5A;
+    color: #FFF9F0;
+    border: 2px solid #6F5543;
+    border-radius: 8px;
+    box-shadow: 4px 4px 0 #D8C3AE;
+    font-family: inherit;
+    font-size: .85rem;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: .5px;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.form-submit:hover {
+    background: #735943;
+    transform: translateY(2px);
+    box-shadow: 2px 2px 0 #D8C3AE;
+}
+
+@media (max-width: 600px) {
+    .birthday-form {
+        width: 92%;
+        padding: 25px 18px;
+        margin: 50px auto;
+    }
+
+    .form-question {
+        padding: 17px;
+    }
+}
+
 
